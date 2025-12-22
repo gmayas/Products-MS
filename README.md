@@ -12,7 +12,7 @@ Products-MS fue creado como proyecto de práctica para ir adquiriendo las habili
 
 Para poder crear o registrar un producto, realice un Post como se muestra en la imagen:
 
-![](/imagenes/02.png)
+![](/imagenes/02-A.png)
 
 ## Ver todos los productos:
 
